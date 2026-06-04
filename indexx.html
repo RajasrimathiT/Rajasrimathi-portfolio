@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rajasrimathi T | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f8f9fc;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(135deg,#111827,#1f2937);
+    color:white;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:4rem;
+    letter-spacing:2px;
+}
+
+.hero h3{
+    color:#cbd5e1;
+    margin-top:10px;
+    font-weight:400;
+}
+
+.hero p{
+    max-width:700px;
+    margin:20px auto;
+    color:#d1d5db;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    background:white;
+    color:#111827;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:600;
+    margin-top:15px;
+}
+
+section{
+    padding:80px 10%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:2rem;
+    margin-bottom:40px;
+    color:#111827;
+}
+
+.about{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+}
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:20px;
+}
+
+.skill{
+    background:white;
+    padding:20px;
+    text-align:center;
+    border-radius:12px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.08);
+    font-weight:600;
+}
+
+.timeline{
+    position:relative;
+    max-width:900px;
+    margin:auto;
+}
+
+.timeline-item{
+    background:white;
+    padding:25px;
+    margin-bottom:20px;
+    border-left:5px solid #111827;
+    border-radius:10px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.08);
+}
+
+.timeline-item h3{
+    color:#111827;
+}
+
+.certifications ul,
+.achievements ul{
+    list-style:none;
+}
+
+.certifications li,
+.achievements li{
+    background:white;
+    margin:10px 0;
+    padding:15px;
+    border-radius:10px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.08);
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact p{
+    margin:10px 0;
+}
+
+footer{
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+    .hero h1{
+        font-size:2.8rem;
+    }
+
+    .about{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="hero">
+        <h1>RAJASRIMATHI T</h1>
+        <h3>Computer Science Engineering Student</h3>
+
+        <p>
+            Motivated B.E. Computer Science and Engineering student seeking
+            opportunities to gain practical experience and enhance technical
+            skills. Quick learner with strong teamwork, communication, leadership,
+            and problem-solving abilities.
+        </p>
+
+        <a href="#contact" class="btn">Contact Me</a>
+    </div>
+</header>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about">
+        <div class="card">
+            <h3>Profile</h3>
+            <p>
+                Currently pursuing B.E. Computer Science and Engineering
+                (2024–2028). Passionate about Full Stack Development,
+                Machine Learning, and creating impactful technology solutions.
+                Enthusiastic about learning new technologies and working in
+                collaborative environments.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Personal Details</h3>
+            <p><strong>Phone:</strong> 8056124678</p>
+            <p><strong>Email:</strong> rajasrimathi110@gmail.com</p>
+            <p><strong>Location:</strong> Theni, Tamil Nadu</p>
+            <p><strong>College:</strong> AAA College of Engineering & Technology, Sivakasi</p>
+        </div>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">Skills</h2>
+
+    <div class="skills">
+        <div class="skill">Python</div>
+        <div class="skill">Java</div>
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">React.js</div>
+        <div class="skill">MongoDB</div>
+        <div class="skill">MySQL</div>
+        <div class="skill">MS Excel</div>
+        <div class="skill">MS Word</div>
+        <div class="skill">Email Management</div>
+        <div class="skill">Leadership</div>
+        <div class="skill">Teamwork</div>
+    </div>
+</section>
+
+<section id="education">
+    <h2 class="section-title">Education</h2>
+
+    <div class="timeline">
+        <div class="timeline-item">
+            <h3>B.E Computer Science and Engineering</h3>
+            <p>AAA College of Engineering & Technology, Sivakasi</p>
+            <p><strong>Duration:</strong> Sep 2024 - Sep 2028</p>
+        </div>
+    </div>
+</section>
+
+<section id="experience">
+    <h2 class="section-title">Experience</h2>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+            <h3>Full Stack Development Intern</h3>
+            <p>Vinsup Info Tech, Madurai</p>
+            <p><strong>Year:</strong> 2025</p>
+            <p>
+                Completed an internship project and gained hands-on
+                experience in Full Stack Development.
+            </p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>Workshop Participant</h3>
+            <p>IIT Research Park, Chennai</p>
+            <p><strong>Year:</strong> 2025</p>
+            <p>
+                Participated in a workshop conducted at IIT Research Park,
+                enhancing technical exposure and industry knowledge.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section class="certifications">
+    <h2 class="section-title">Certifications</h2>
+
+    <ul>
+        <li>NPTEL Course Certificate</li>
+        <li>Introduction to Machine Learning</li>
+        <li>Oracle Foundations Associate</li>
+    </ul>
+</section>
+
+<section class="achievements">
+    <h2 class="section-title">Achievements & Activities</h2>
+
+    <ul>
+        <li>Tamil Hackathon Participant</li>
+        <li>Built a strong project-oriented team during Tamil Hackathon</li>
+        <li>Participated in Technical Symposiums</li>
+        <li>Demonstrated leadership and organizational skills</li>
+    </ul>
+</section>
+
+<section id="contact" class="contact">
+    <h2 class="section-title">Contact</h2>
+
+    <p><strong>Email:</strong> rajasrimathi110@gmail.com</p>
+    <p><strong>Phone:</strong> 8056124678</p>
+    <p><strong>Location:</strong> Theni, Tamil Nadu</p>
+</section>
+
+<footer>
+    <p>© 2026 Rajasrimathi T | Portfolio</p>
+</footer>
+
+</body>
+</html>
